@@ -22,7 +22,7 @@ The interesting part is the dotted path: ingestion doesn't schedule the transfor
 | **Data catalog** (OpenMetadata) | [economy-catalog.geraldoschuetze.com](https://economy-catalog.geraldoschuetze.com) — read-only guest, credentials in the repo README |
 | **Source** | [brazil-economy-observatory-public](https://github.com/geraldoschuetze/brazil-economy-observatory-public) |
 
-**8 Airflow pipelines** · **51 dbt data-quality tests** · **4 institutions, 7+ public APIs** · **3 environments** promoted DEV → QA → PROD through GitHub Actions · column-level lineage and glossary in the catalog · ~29 charts.
+**8 Airflow pipelines** · **51 dbt data-quality tests** · **4 institutions, 7+ public APIs** · **3 environments** promoted DEV → QA → PROD through GitHub Actions · column-level lineage and glossary in the catalog · a dashboard organised around six questions, each answered in one line written from the data (~30 charts).
 
 ### Stack
 
